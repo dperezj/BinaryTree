@@ -2,8 +2,8 @@
 // Created by dperezj on 2/24/2026.
 //
 
-#ifndef LABS_MYBST_H
-#define LABS_MYBST_H
+#ifndef MYBST_H
+#define MYBST_H
 #include <iostream>
 #include <vector>
 #include "MyBinaryTree.h"
