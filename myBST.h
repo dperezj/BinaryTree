@@ -25,7 +25,19 @@ public:
     };
     MyBST(): root(nullptr), nodes(0) {};
 
-    ~MyBST(){};
+    ~MyBST() override {
+        clear(root);
+        root = nullptr;
+    }
+
+    void clear(Node* current) {
+        if (current == nullptr) {
+            return;
+        }
+        clear(current->left);
+        clear(current->right);
+        delete current;
+    }
 
     Node& findSmallest(Node& start) {
         if (start.left == nullptr) {
